@@ -1,0 +1,38 @@
+body {
+  background: #020617;
+  color: white;
+  font-family: Arial;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+}
+
+.local-gif, .gif-result {
+  width: 220px;
+  border-radius: 12px;
+}
+
+.button-container {
+  margin-top: 20px;
+  position: relative;
+  height: 100px;
+}
+
+.btn {
+  padding: 10px 25px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  position: absolute;
+}
+
+.yes-btn { background: #22c55e; left: 20%; }
+.no-btn  { background: #ef4444; left: 60%; }
+
+.result-container { display: none; }
